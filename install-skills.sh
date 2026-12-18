@@ -38,6 +38,7 @@ tt-a1i/archify --skill archify --skill archify-pr
 emilkowalski/skills --skill *
 wondelai/skills --skill lean-ux --skill ux-heuristics --skill steve-jobs-design-review --skill web-typography
 Paramchoudhary/ResumeSkills --skill linkedin-profile-optimizer --skill creative-portfolio-resume --skill portfolio-case-study-writer --skill resume-ats-optimizer --skill resume-tailor
+ayghri/i-have-adhd --skill i-have-adhd
 LIST
 set +f
 
