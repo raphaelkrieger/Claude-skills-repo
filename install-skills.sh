@@ -40,6 +40,7 @@ emilkowalski/skills --skill *
 wondelai/skills --skill lean-ux --skill ux-heuristics --skill steve-jobs-design-review --skill web-typography --skill refactoring-ui --skill design-everyday-things
 Paramchoudhary/ResumeSkills --skill linkedin-profile-optimizer --skill creative-portfolio-resume --skill portfolio-case-study-writer --skill resume-ats-optimizer --skill resume-tailor
 ayghri/i-have-adhd --skill i-have-adhd
+NVIDIA/SkillSpector --skill skill-inspector
 LIST
 set +f
 
